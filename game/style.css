@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #101827; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: "Trebuchet MS", Verdana, system-ui, sans-serif; color: #eaf6ff;
+  background: radial-gradient(1100px 620px at 50% 18%, #274b73 0%, #101827 62%);
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#sky {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 2px rgba(160,220,255,.25);
+  background: #87c7ee; cursor: crosshair;
+}
+#hint {
+  position: absolute; left: 50%; bottom: -30px; transform: translateX(-50%);
+  white-space: nowrap; font-size: 13px; letter-spacing: .04em; color: #b9d9ef;
+}
+@media (max-height: 760px) { #hint { display: none; } }
